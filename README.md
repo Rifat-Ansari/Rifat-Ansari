@@ -18,8 +18,18 @@ Dhaka, Bangladesh
 I'm an AI engineer and researcher who builds systems that sense, decide and act in the real world. My work usually covers the whole path: sensors and microcontrollers collect the data, AI models make sense of it, and a web or mobile app puts the result in front of people.
 
 - **AI engineering:** I build computer vision and large language model features into working products.
-- **Research:** I study how machine learning can help detect schizophrenia from brain signals (EEG).
+- **Research:** I explore how AI can be applied to health, vision, robotics and language problems.
 - **IoT and robotics:** I write firmware for ESP32 and M5Stick devices, and plan GPS routes for autonomous robots.
+
+## Research and applied projects
+
+| Area | What I explore |
+|---|---|
+| 🧠 **AI for disease detection** | Finding signs of neurological and mental health conditions in medical data, using neural networks and classical machine learning |
+| ⌚ **Wearable health sensing** | Collecting heart rate and ECG signals from low-cost devices for remote monitoring |
+| 👁️ **Computer vision** | Reading Bangla licence plates and identifying vehicle type and colour from camera images |
+| 🤖 **Autonomous robotics** | Path planning, area coverage and obstacle avoidance for GPS-guided ground robots |
+| 💬 **Language models** | Reading CVs, matching students with research supervisors and explaining each match |
 
 ## Where I've worked
 
@@ -31,7 +41,7 @@ Route planning for autonomous ground robots. The software turns a mapped area in
 
 ### 🩺 HealthTech
 
-- **EEG research:** schizophrenia detection using neural networks and classical machine learning. See the [EEG Project](https://github.com/Rifat-Ansari/EEG-Project).
+- **Brain signal analysis:** machine learning on EEG recordings. See the [EEG Project](https://github.com/Rifat-Ansari/EEG-Project).
 - **Connected care:** patient and doctor apps with appointments, prescriptions and AI-assisted review of vital signs.
 - **Wearables:** firmware that reads heart rate and ECG sensors and sends the data to a server.
 
